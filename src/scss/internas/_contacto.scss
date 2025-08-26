@@ -1,0 +1,65 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.contenido-contacto {
+    background-color: v.$grisClaro;
+    border: solid 1px v.$secundario;
+    border-radius: 1rem;
+    padding: v.$separacion;
+    max-width: 60rem;
+    margin: 0 auto;
+
+    form {
+
+        .campo {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin-bottom: 2rem;
+
+            label {
+                font-size: 2rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                text-align: center;
+                margin-right: 2rem;
+                color: v.$secundario;
+            }
+            
+            input {
+                height: 5rem;
+                width: 100%;
+                border: none;
+                border-radius: 1rem;
+                text-align: center;
+            }
+
+            select {
+                height: 5rem;
+                border-radius: 1rem;
+                text-align: center;
+                border: none;
+                background-color: v.$blanco;
+            }
+
+            button {
+                bottom: unset;
+                background-color: v.$secundario;
+                color: v.$blanco;
+                padding: 2rem 0;
+                margin-top: 2rem;
+                border: none;
+                border-radius: 1rem;
+                font-size: 2rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                transition: background-color, transform .3s;
+
+                &:hover {
+                    background-color: #9d7a45;
+                    transform: scale(1.1);
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,24 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.contenido-menu {
+    display: flex;
+    flex-direction: column-reverse;
+
+    @include m.tablet { 
+        @include m.grid(2, v.$separacion);
+        align-items: center;
+    }
+
+    .texto {
+        p {
+            font-size: 2rem;
+        }
+    }
+
+    .imagen {
+        img {
+            border-radius: 1rem;
+        }
+    }
+}
